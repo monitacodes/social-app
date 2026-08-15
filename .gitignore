@@ -1,0 +1,12 @@
+node_modules
+
+# Environment — contains the Atlas connection string, never commit it
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+*.log
+
+# macOS
+.DS_Store
